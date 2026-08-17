@@ -2,9 +2,7 @@ numpy==2.2.5
 pandas==2.2.3
 opencv-python==4.11.0.86
 matplotlib==3.10.3
-pillow==11.2.1
-torch==2.7.1
-ultralytics==8.3.137
+git+https://github.com/SonySemiconductorSolutions/aitrios-rpi-application-module-library.git
 gpiozero==1.6.2
 RPi.GPIO==0.7.1
 typing_extensions==4.14.0
