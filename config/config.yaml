@@ -3,19 +3,15 @@
 
 # File System Configuration
 # ------------------------
-model_path: "models/yolo112025-04-23default_e200_p20_b-1_augment/weights/best.pt"
+model_path: "models/yolo11n"
 images_folder: "/home/vcv/vespcv/data/images"
-log_file_path: 'data/logs/detector.log'
+log_file_path: "data/logs/detector.log"
 
 # Detection Configuration
 # ----------------------
 # Confidence threshold (0.0 - 1.0)
 # Higher values require stronger confidence for detections
-conf_threshold: 0.80
-
-# Target species for detection
-class_names: ['amel', 'vcra', 'vespsp', 'vvel', 'vzon']
-
+conf_threshold: 0.55
 
 # Timing Configuration
 # ------------------
@@ -27,7 +23,7 @@ chart_interval: 15
 
 # Hardware Configuration
 # --------------------
-# Camera type: 
+# Camera type:
 # IMX500 for Raspberry Pi AI Camera / Sony
 camera_type: imx500
 
@@ -38,22 +34,22 @@ camera:
   height: 1520
   framerate: 30
   #IMX500 has manual/mechanical focus
-  autofocus_enabled: false  # No software autofocus
-  autofocus_mode: false     # Keep autofocus mode disabled
+  autofocus_enabled: false # No software autofocus
+  autofocus_mode: false # Keep autofocus mode disabled
   # Exposure / sensitivity
-  gain: 4.0                 # Very high gain for maximum brightness
-  timeout: 8000             # Reduced timeout to prevent long waits
+  gain: 4.0 # Very high gain for maximum brightness
+  timeout: 8000 # Reduced timeout to prevent long waits
   # lens_position: 10         not used
-  exposure: normal          # Normal exposure mode (other options: sport, night)
-  ev: 4.0                   # Very high exposure value for maximum brightness
+  exposure: normal # Normal exposure mode (other options: sport, night)
+  ev: 4.0 # Very high exposure value for maximum brightness
 
 # GPIO control settings
 led:
-  pin: 21          # GPIO pin number for the LED
-  on_duration: 3   # LED activation duration after detection (in seconds)
-  enabled: false   # Whether GPIO control is enabled by default
+  pin: 21 # GPIO pin number for the LED
+  on_duration: 3 # LED activation duration after detection (in seconds)
+  enabled: false # Whether GPIO control is enabled by default
 
 # Mail Alert Configuration
 # -------------------
 # Enable/disable features by default
-mail_alert_enabled: false  # Whether mail alerts are enabled by default
+mail_alert_enabled: false # Whether mail alerts are enabled by default
